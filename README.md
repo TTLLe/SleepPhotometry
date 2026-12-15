@@ -10,7 +10,8 @@ MATLAB code for TTL synchronization and validation, fiber photometry preprocessi
 - [1. TTL synchronization and validation](#1-ttl-synchronization-and-validation)
 - [2. Fiber photometry preprocessing](#2-fiber-photometry-preprocessing)
 - [3. Sleep–photometry alignment](#3-sleepphotometry-alignment)
-- [Software citation](#software-citation)
+- [Acknowledgements](#acknowledgements)
+- [Citation](#citation)
 
 ## System requirements
 
@@ -269,6 +270,18 @@ Files are saved in `output/`:
 
 The reference aligned CSV contains 735,368 samples and is provided as `Aligned_Photometry_Sleep.zip`. It can be extracted manually for comparison with the newly generated output.
 
-## Software citation
+## Acknowledgements
 
-ThinkerTech Nanjing BioScience Inc. (2024). *AnalysisPackageForTrippleColorOGFiberPhotometry* (Version v1) [Software]. Zenodo. CC BY 4.0. https://doi.org/10.5281/zenodo.11363248
+The fiber photometry preprocessing code was adapted from the following software to meet the specific analysis requirements of this study:
+
+ThinkerTech Nanjing BioScience Inc. (2024). *AnalysisPackageForTrippleColorOGFiberPhotometry* (Version v1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.11363248
+
+The original software is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+## Citation
+
+This repository contains the MATLAB code associated with our manuscript.
+
+Until the manuscript is published, please cite this repository: https://github.com/TTLLe/SleepPhotometry.
+
+Full citation details will be provided upon publication.
