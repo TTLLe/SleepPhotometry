@@ -1,0 +1,53 @@
+{
+  "reference": "FTDI PULSE_OK HIGH software-command return time",
+  "limitation": "Software timing reference only; not measured electrical TTL edges.",
+  "counts": {
+    "photometry": 100,
+    "eeg_emg": 100,
+    "ftdi": 100
+  },
+  "ftdi_status": "COMPLETED",
+  "pairing_guard_ms": 1813.5000000002037,
+  "raw_inter_pulse_interval_difference": {
+    "photometry_minus_eeg_emg": {
+      "n": 99,
+      "rmse_ms": 5.6707739125531456,
+      "p95_abs_ms": 12.029999998958372,
+      "max_abs_ms": 15.799999999217107
+    },
+    "photometry_minus_ftdi": {
+      "n": 99,
+      "rmse_ms": 4.9976785690446386,
+      "p95_abs_ms": 10.3516999983185,
+      "max_abs_ms": 13.195999999879859
+    },
+    "eeg_emg_minus_ftdi": {
+      "n": 99,
+      "rmse_ms": 1.7600118141179979,
+      "p95_abs_ms": 3.3315999996375463,
+      "max_abs_ms": 6.97100000024875
+    }
+  },
+  "two_anchor_held_out_residual": {
+    "photometry_minus_ftdi": {
+      "n": 98,
+      "rmse_ms": 3.9123441722834627,
+      "p95_abs_ms": 6.780579750011384,
+      "max_abs_ms": 12.523307581432164,
+      "mapping": {
+        "scale": 0.99999615532906549,
+        "offset_s": -12.703074548187139
+      }
+    },
+    "eeg_emg_minus_ftdi": {
+      "n": 98,
+      "rmse_ms": 0.23071280969520691,
+      "p95_abs_ms": 0.37945978476727754,
+      "max_abs_ms": 0.41212643827748252,
+      "mapping": {
+        "scale": 1.0000070156155143,
+        "offset_s": -26.118374415035738
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+TTL,PhotometryTime_s,SleepDeviceTime_s,Residual_ms,Role
+1,544.194,18.041589,0,Anchor
+2,548.785,22.633989,-1.45171498871122,Validation
+3,18885.804,18359.435689,9.2922556650592,Validation
+4,18893.994,18367.634889,0,Anchor

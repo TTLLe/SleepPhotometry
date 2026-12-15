@@ -1,0 +1,14 @@
+# Generated analysis outputs
+**/output/
+
+# Manually extracted large CSV files
+/PhotometryAnalysis/example_data/SaveData_20267231428cal_CH1.csv
+/SleepPhotometryAlignment/reference_output/Aligned_Photometry_Sleep.csv
+/TTLalignment/example_data/photometry/SaveData_20261211357event.csv
+
+# MATLAB temporary files and OS metadata
+*.asv
+*.m~
+*.autosave
+.DS_Store
+Thumbs.db
