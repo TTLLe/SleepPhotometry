@@ -154,8 +154,9 @@ Channel,Time_s,Fluorescence,ManualMark,WavelengthCode,VideoMark
 - Channel: 1 (CH1, PZ).
 - Time_s: elapsed acquisition time in seconds.
 - Fluorescence: recorded fluorescence intensity.
-- WavelengthCode: 1 = 405 nm; 2 = 470 nm. Other codes are not used in the analysis.
-- ManualMark and VideoMark: marker fields (use 0 if unavailable).
+- ManualMark: manual marker field (use 0 if unavailable).
+- WavelengthCode: 1 = 405 nm; 2 = 470 nm. Other valid codes are not used in the analysis.
+- VideoMark: video marker field (use 0 if unavailable).
 
 Include a header row, use a common acquisition clock, and arrange samples chronologically.
 
