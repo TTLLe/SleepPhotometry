@@ -277,7 +277,6 @@ The fiber photometry preprocessing code was adapted from the following software 
 
 ThinkerTech Nanjing BioScience Inc. (2024). *AnalysisPackageForTrippleColorOGFiberPhotometry* (Version v1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.11363248
 
-The original software is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 ## Citation
 
